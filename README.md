@@ -6,6 +6,7 @@
 > 全部为官方或可信来源，拒绝捆绑与修改版。
 
 [![Platform](https://img.shields.io/badge/Platform-All-blue)]()
+[![TG Group](https://img.shields.io/badge/TG%20%E4%BA%A4%E6%B5%81%E7%BE%A4-%E5%8A%A0%E5%85%A5-2CA5E0.svg?style=flat-square&logo=telegram)](https://t.me/+5IxXmEOGFHczY2E1)
 [![Updated](https://img.shields.io/badge/Updated-2026--11--12-brightgreen)]()
 [![Safe](https://img.shields.io/badge/Source-Official-success)]()
 
@@ -156,3 +157,13 @@ iOS 省心              → Shadowrocket
 
 本仓库仅整理公开客户端的官方下载地址，不提供任何节点或订阅。
 请遵守所在地区法律法规。
+
+---
+
+## 💬 配置卡住了？
+
+加入官方交流群，群里有人帮你配：
+
+👉 **[https://t.me/+5IxXmEOGFHczY2E1](https://t.me/+5IxXmEOGFHczY2E1)**
+
+漏单 / 退款请私聊客服 **@flyingiq_bot**（附注册邮箱 + 订单号 + 付款截图）。
