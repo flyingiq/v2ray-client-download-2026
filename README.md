@@ -14,6 +14,15 @@
 
 📖 配套节点与线路推荐：[2026 最新平价稳定机场推荐](https://github.com/flyingiq/airport-recommended-2026)
 
+
+## 🎬 视频实测
+
+> 2 元档 48 台节点，电信 / 联通 / 移动三网实测 + 4K / ChatGPT / GitHub 实跑，全程零丢包。
+
+- 📺 完整长测：https://youtu.be/bj1b_kQJs_A
+- ⚡ 竖版速看：https://youtu.be/_VGYo-lHtks
+- 🎥 频道（持续更新线路实测）：https://www.youtube.com/@flyingiqchen6492
+
 ---
 
 ## 目录
